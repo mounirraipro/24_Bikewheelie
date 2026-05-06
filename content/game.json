@@ -1,0 +1,366 @@
+{
+  "name": "Bike Wheelie",
+  "domain": "bikewheelie.online",
+  "slug": "bikewheelie",
+  "genre": "Racing",
+  "iframeUrl": "/game/index.html",
+  "seo": {
+    "title": "Bike Wheelie - Free Online Bike Balance Game",
+    "description": "Play Bike Wheelie free online. Keep the front wheel up, balance your rider, and see how far you can go in this simple browser stunt game with no download required.",
+    "keywords": [
+      "Bike Wheelie",
+      "wheelie bike game",
+      "free bike game",
+      "stunt game",
+      "browser racing game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Hold the wheelie as long as you can.",
+    "heroSubtitle": "A free bike balance game you can play instantly in your browser.",
+    "lede": "Bike Wheelie turns one simple idea into a tense skill challenge: lift the front wheel, keep your balance, and avoid dropping too early. It is quick to learn, but every extra meter feels earned.",
+    "stats": [
+      {
+        "value": "0",
+        "label": "Downloads"
+      },
+      {
+        "value": "100%",
+        "label": "Free"
+      },
+      {
+        "value": "Skill",
+        "label": "Based"
+      },
+      {
+        "value": "Instant",
+        "label": "Play"
+      }
+    ],
+    "about": {
+      "kicker": "About the game",
+      "headline": "A clean stunt challenge built around timing and balance.",
+      "paragraph1": "Bike Wheelie is a free browser game about controlling a rider through a long wheelie. The rules are simple, but the balance point changes constantly as the bike moves.",
+      "paragraph2": "You can play without installing an app or creating an account. Open the play page and use short, careful inputs to keep the front wheel raised."
+    },
+    "howToPlay": {
+      "headline": "How to play Bike Wheelie",
+      "subheading": "Lift the wheel, manage the angle, and stay calm when the bike starts to tip."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the game",
+        "desc": "Use the Play page to load the bike game in the local iframe."
+      },
+      {
+        "icon": "eye",
+        "title": "Watch the angle",
+        "desc": "Keep an eye on how far back the rider leans."
+      },
+      {
+        "icon": "refresh",
+        "title": "Tap with control",
+        "desc": "Use short presses instead of holding too long."
+      },
+      {
+        "icon": "target",
+        "title": "Find the balance point",
+        "desc": "The best runs come from small corrections at the right moment."
+      },
+      {
+        "icon": "trophy",
+        "title": "Chase distance",
+        "desc": "Replay to beat your best run and improve consistency."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Balance",
+        "icon": "target",
+        "color": "#2563eb",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Stunts",
+        "icon": "bolt",
+        "color": "#d97706",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Timing",
+        "icon": "refresh",
+        "color": "#0f766e",
+        "bg": "#ccfbf1",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Distance",
+        "icon": "trophy",
+        "color": "#7c3aed",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Mastery",
+        "icon": "star",
+        "color": "#dc2626",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant play",
+        "desc": "Launch the game from your browser with no download."
+      },
+      {
+        "icon": "target",
+        "title": "Skill challenge",
+        "desc": "Every run depends on timing, patience, and small corrections."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and mobile",
+        "desc": "The embedded HTML5 game supports modern browsers."
+      },
+      {
+        "icon": "refresh",
+        "title": "Fast retries",
+        "desc": "Restart quickly and try to beat your best distance."
+      },
+      {
+        "icon": "shield",
+        "title": "Clean site experience",
+        "desc": "No chat, no account system, and no user-generated content."
+      },
+      {
+        "icon": "star",
+        "title": "Free access",
+        "desc": "Play without a subscription or premium gate."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Bike Wheelie free?",
+        "a": "Yes. You can play for free in your browser."
+      },
+      {
+        "q": "How do I play?",
+        "a": "Use the game controls to lift the front wheel and keep the rider balanced for as long as possible."
+      },
+      {
+        "q": "Do I need to download anything?",
+        "a": "No. The game loads inside the browser."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "Yes, it is an HTML5 game designed for modern browsers."
+      },
+      {
+        "q": "Why is balance difficult?",
+        "a": "The rider can tip backward or drop the wheel, so small corrections matter."
+      },
+      {
+        "q": "Can I play fullscreen?",
+        "a": "Yes. Use the fullscreen button around the game frame for a larger view."
+      }
+    ],
+    "cta": {
+      "headline": "Ready to test your balance?",
+      "subtext": "Open Bike Wheelie and start a free run now."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start riding",
+    "steps": [
+      {
+        "title": "Open Bike Wheelie",
+        "desc": "The game loads inside the play frame."
+      },
+      {
+        "title": "Lift the front wheel",
+        "desc": "Use careful input to start the wheelie without flipping back."
+      },
+      {
+        "title": "Hold the balance",
+        "desc": "Make small corrections and chase a longer distance each run."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Is Bike Wheelie free?",
+        "a": "Yes. You can play for free in your browser."
+      },
+      {
+        "q": "How do I play?",
+        "a": "Use the game controls to lift the front wheel and keep the rider balanced for as long as possible."
+      },
+      {
+        "q": "Do I need to download anything?",
+        "a": "No. The game loads inside the browser."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "Yes, it is an HTML5 game designed for modern browsers."
+      },
+      {
+        "q": "Why is balance difficult?",
+        "a": "The rider can tip backward or drop the wheel, so small corrections matter."
+      },
+      {
+        "q": "Can I play fullscreen?",
+        "a": "Yes. Use the fullscreen button around the game frame for a larger view."
+      },
+      {
+        "q": "Is Bike Wheelie a racing game?",
+        "a": "It is closer to a skill and balance challenge than a traditional race."
+      },
+      {
+        "q": "What is the best beginner tip?",
+        "a": "Avoid holding the input too long. Small taps are easier to control."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Bike Wheelie is a simple stunt game where the goal is to keep your bike balanced on one wheel. The challenge comes from timing each correction before the rider tips too far.",
+    "steps": [
+      {
+        "title": "Open Bike Wheelie",
+        "desc": "The game loads inside the play frame."
+      },
+      {
+        "title": "Lift the front wheel",
+        "desc": "Use careful input to start the wheelie without flipping back."
+      },
+      {
+        "title": "Hold the balance",
+        "desc": "Make small corrections and chase a longer distance each run."
+      }
+    ],
+    "mechanic": {
+      "title": "Core mechanic",
+      "desc": "Raise the front wheel and manage the bike angle with controlled inputs. The longer you stay balanced, the better your run feels."
+    },
+    "difficultyProgression": "Early runs teach the basic balance point. Longer runs demand calmer inputs and faster reactions to small changes in angle.",
+    "tips": [
+      {
+        "title": "Tap lightly",
+        "desc": "Short taps give you more control than long presses."
+      },
+      {
+        "title": "Watch the rider",
+        "desc": "The rider angle tells you when to correct."
+      },
+      {
+        "title": "Do not panic",
+        "desc": "Overcorrecting usually ends a good run."
+      },
+      {
+        "title": "Replay often",
+        "desc": "Fast retries help build muscle memory."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Bike Wheelie Guides",
+    "subheading": "Balance tips and browser play advice.",
+    "introParagraph": "Use these short guides to understand the basics and improve your wheelie distance.",
+    "posts": [
+      {
+        "slug": "bike-wheelie-beginner-guide",
+        "title": "Bike Wheelie Beginner Guide",
+        "excerpt": "Learn the basic rhythm of holding a wheelie.",
+        "category": "Guide",
+        "readTime": "4 min read",
+        "date": "2026-05-06",
+        "icon": "target",
+        "sections": [
+          {
+            "heading": "Start with small inputs",
+            "paragraphs": [
+              "The biggest beginner mistake is holding the control too long. Bike Wheelie rewards short corrections and patience.",
+              "Focus on keeping the rider near the balance point instead of trying to force a perfect angle."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-to-hold-longer-wheelies",
+        "title": "How to Hold Longer Wheelies",
+        "excerpt": "Practical advice for better distance.",
+        "category": "Tips",
+        "readTime": "4 min read",
+        "date": "2026-05-06",
+        "icon": "bolt",
+        "sections": [
+          {
+            "heading": "Control the angle",
+            "paragraphs": [
+              "Watch the bike carefully. If the rider leans too far back, ease off before the run collapses.",
+              "A longer wheelie usually comes from many small saves, not one dramatic move."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "why-simple-bike-games-work",
+        "title": "Why Simple Bike Games Are So Addictive",
+        "excerpt": "One mechanic can create a lot of challenge.",
+        "category": "Design",
+        "readTime": "4 min read",
+        "date": "2026-05-06",
+        "icon": "star",
+        "sections": [
+          {
+            "heading": "Easy to understand",
+            "paragraphs": [
+              "Bike Wheelie is satisfying because the goal is obvious from the first second. You know what went wrong, and you want one more attempt."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "browser-bike-game-comfort",
+        "title": "Browser Bike Game Comfort Tips",
+        "excerpt": "Make the game easier to see and control.",
+        "category": "Settings",
+        "readTime": "4 min read",
+        "date": "2026-05-06",
+        "icon": "device",
+        "sections": [
+          {
+            "heading": "Use a stable setup",
+            "paragraphs": [
+              "On desktop, use a comfortable mouse or keyboard position. On mobile, keep the screen steady so taps stay consistent."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "safe-free-bike-games",
+        "title": "Playing Free Bike Games Safely",
+        "excerpt": "Enjoy browser games without unnecessary friction.",
+        "category": "Safety",
+        "readTime": "4 min read",
+        "date": "2026-05-06",
+        "icon": "shield",
+        "sections": [
+          {
+            "heading": "No account needed",
+            "paragraphs": [
+              "Bike Wheelie can be played directly from the site. Avoid entering personal information on unrelated pages and take breaks between repeated attempts."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "embedUrl": "https://html5.gamemonetize.co/9b0bxr3ep410xxl6s8bkltgzix5gctne/",
+  "embedSource": "GameMonetize - Wheelie Bike New"
+}
