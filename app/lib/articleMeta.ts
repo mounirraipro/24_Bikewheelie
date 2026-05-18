@@ -310,4 +310,14 @@ export const articleMeta: Record<string, ArticleMeta> = {
         category: 'Guides',
         readTime: '7 min read',
     },
+    'bike-wheelie-balance-guide': {
+        slug: 'bike-wheelie-balance-guide',
+        title: 'Bike Wheelie Balance Guide: How to Hold Longer Runs Without Losing Control',
+        description: 'A practical Bike Wheelie guide to balance, rhythm, safe corrections, browser comfort, and better high-score habits.',
+        datePublished: '2026-05-17',
+        dateModified: '2026-05-17',
+        keywords: ['Bike Wheelie guide', 'wheelie game tips', 'bike balance game', 'free arcade bike game'],
+        category: 'Guide',
+        readTime: '12 min read',
+    },
 };
